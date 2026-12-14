@@ -12,6 +12,7 @@ setopt hist_ignore_all_dups
 setopt hist_ignore_space
 
 alias ls='ls -GF'
+alias k='kubectl'
 
 export LC_ALL=en_US.UTF-8
 
