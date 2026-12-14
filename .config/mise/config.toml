@@ -1,6 +1,7 @@
 [settings]
 paranoid = true
 minimum_release_age = "7d"
+idiomatic_version_file_enable_tools = ["ruby"]
 
 [tools]
 fzf = "0.74.2"
@@ -8,5 +9,4 @@ ghq = "1.10.1"
 lazydocker = "0.23.1"
 lazygit = "0.64.0"
 node = "26.12.1"
-# ruby = "4.0.6"
 terraform = "1.15.8"
